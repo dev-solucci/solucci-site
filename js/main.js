@@ -215,7 +215,7 @@ var $$ = function (s, c) { return [].slice.call((c || document).querySelectorAll
   if (!forma || !entrada || !saida || !consola) return;
 
   var fine = matchMedia('(pointer:fine)').matches;
-  var WA = 'https://wa.me/5512997303068?text=Oi%2C%20Solucci.%20Tenho%20um%20projeto%20pra%20tirar%20do%20papel.';
+  var WA = 'https://wa.me/5512981569832?text=Oi%2C%20Solucci.%20Tenho%20um%20projeto%20pra%20tirar%20do%20papel.';
 
   // a estrela da marca, tirada do próprio arquivo do logo
   var ESTRELA =
@@ -295,7 +295,7 @@ var $$ = function (s, c) { return [].slice.call((c || document).querySelectorAll
       linha('ret', 'o resto a gente mostra na conversa');
     },
     contato: function () {
-      itemLink('whatsapp', '+55 12 99730 3068', WA);
+      itemLink('whatsapp', '+55 12 98156 9832', WA);
       itemLink('email', 'contato@solucci.com.br', 'mailto:contato@solucci.com.br');
       item('status', 'aberto pra novos projetos');
     },
